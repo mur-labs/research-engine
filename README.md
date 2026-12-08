@@ -1,4 +1,4 @@
-# mur-lab's research-engine
+# research-engine — PRISMA-traceable literature review CLI
 
 **Reproducible, PRISMA-traceable academic literature discovery and page-verified evidence synthesis — right from your terminal.**
 
